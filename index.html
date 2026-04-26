@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>English Learning 💖</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg, #ffd6e0, #e7b6ff);
+}
+
+header {
+    background: #ff8fab;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #7b2cbf;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #7b2cbf;
+}
+
+img {
+    width: 260px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #ff8fab;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff6f91;
+}
+
+footer {
+    background: #7b2cbf;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+
+    if (document.querySelector('input[name="q1"]:checked')?.value === "went") score++;
+    if (document.querySelector('input[name="q2"]:checked')?.value === "have") score++;
+    if (document.querySelector('input[name="q3"]:checked')?.value === "is") score++;
+    if (document.querySelector('input[name="q4"]:checked')?.value === "plays") score++;
+    if (document.querySelector('input[name="q5"]:checked')?.value === "was") score++;
+    if (document.querySelector('input[name="q6"]:checked')?.value === "will go") score++;
+    if (document.querySelector('input[name="q7"]:checked')?.value === "have seen") score++;
+    if (document.querySelector('input[name="q8"]:checked')?.value === "are studying") score++;
+
+    alert("Your score: " + score + "/8 💖");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>💖 English Learning Website 💖</h1>
+<p>Learn English step by step</p>
+</header>
+
+<nav>
+<a href="#history">History</a>
+<a href="#tenses">Tenses</a>
+<a href="#info">Tips</a>
+<a href="#exercise">Exercises</a>
+</nav>
+
+<section id="history">
+<h2>📖 History of the English Language</h2>
+
+<p>English is a West Germanic language that originated in early medieval England. It was brought to Britain by Anglo-Saxon settlers in the 5th century.</p>
+
+<p>After the Norman Conquest in 1066, English was heavily influenced by French and Latin.</p>
+
+<p>Over time, English developed into a global language used in science, business, and communication.</p>
+
+<img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8">
+</section>
+
+<section id="tenses">
+<h2>📚 English Tenses</h2>
+
+<h3>📘 Present Simple</h3>
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<p><b>Use:</b> routines, facts, habits</p>
+<p><b>Form:</b> Subject + V1 (he/she/it + V+s)</p>
+
+<h3>⚡ Present Continuous</h3>
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<p><b>Use:</b> actions happening now</p>
+<p><b>Form:</b> am/is/are + verb-ing</p>
+
+<h3>⏮ Past Simple</h3>
+<img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6">
+<p><b>Use:</b> finished actions in the past</p>
+<p><b>Form:</b> V2 (worked / went)</p>
+
+<h3>🚀 Future Simple</h3>
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+<p><b>Use:</b> future decisions</p>
+<p><b>Form:</b> will + verb</p>
+
+</section>
+
+<section id="info">
+<h2>📖 Learning Tips</h2>
+
+<h3>🧠 Practice Every Day</h3>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<p>Practice English every day, even for 10–15 minutes.</p>
+
+<h3>🎧 Listen to English</h3>
+<img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+<p>Listen to music, podcasts, and watch videos in English.</p>
+
+<h3>🗣 Speak More</h3>
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<p>Try to speak English as much as possible.</p>
+
+<h3>📚 Learn Words in Context</h3>
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353">
+<p>Learn phrases and sentences, not just single words.</p>
+
+</section>
+
+<section id="exercise">
+<h2>📝 Exercises</h2>
+
+<p>1. She _____ to school yesterday.</p>
+<input type="radio" name="q1" value="go"> go<br>
+<input type="radio" name="q1" value="went"> went<br>
+<input type="radio" name="q1" value="goes"> goes<br><br>
+
+<p>2. I _____ finished my homework.</p>
+<input type="radio" name="q2" value="have"> have<br>
+<input type="radio" name="q2" value="has"> has<br>
+<input type="radio" name="q2" value="had"> had<br><br>
+
+<p>3. She _____ watching TV now.</p>
+<input type="radio" name="q3" value="is"> is<br>
+<input type="radio" name="q3" value="are"> are<br>
+<input type="radio" name="q3" value="am"> am<br><br>
+
+<p>4. He _____ football every weekend.</p>
+<input type="radio" name="q4" value="play"> play<br>
+<input type="radio" name="q4" value="plays"> plays<br>
+<input type="radio" name="q4" value="playing"> playing<br><br>
+
+<p>5. I _____ reading when you called.</p>
+<input type="radio" name="q5" value="was"> was<br>
+<input type="radio" name="q5" value="am"> am<br>
+<input type="radio" name="q5" value="were"> were<br><br>
+
+<p>6. I think I _____ tomorrow.</p>
+<input type="radio" name="q6" value="go"> go<br>
+<input type="radio" name="q6" value="will go"> will go<br>
+<input type="radio" name="q6" value="went"> went<br><br>
+
+<p>7. I _____ this movie before.</p>
+<input type="radio" name="q7" value="see"> see<br>
+<input type="radio" name="q7" value="saw"> saw<br>
+<input type="radio" name="q7" value="have seen"> have seen<br><br>
+
+<p>8. They _____ English now.</p>
+<input type="radio" name="q8" value="study"> study<br>
+<input type="radio" name="q8" value="are studying"> are studying<br>
+<input type="radio" name="q8" value="studied"> studied<br><br>
+
+<button onclick="checkQuiz()">Check Answers</button>
+</section>
+
+<footer>
+<p>💖 Educational Website</p>
+<p>Created by Anna Zykova</p>
+</footer>
+
+</body>
+</html>
